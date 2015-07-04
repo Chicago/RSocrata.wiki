@@ -1,14 +1,12 @@
 Below outlines upcoming features and bug fixes slated for future releases of RSocrata on the [Comprehensive R Archive Network (CRAN)](http://cran.r-project.org/). Many of these items are already available on the [issue page](https://github.com/Chicago/RSocrata/issues) and are queued in the list below.
 
-The next planned release of RSocrata on CRAN will be version 1.6, while version 1.7 is being planned.
+The next planned release of RSocrata on CRAN will be version 1.6.1, while version 1.7 and 2.0 are being planned.
 
 ## Release 1.5.1
-
 ### Bug fixes
 * Deprecated `httr::guess_media()`, implement `httr::guess_type()` ([#4](https://github.com/Chicago/RSocrata/issues/4))
 
 ## Release 1.6
-
 ### Features
 * Show list of datasets available on any Socrata portal `ls.socrata()`
 * Allow users to pass along SODA API tokens in separate, optional argument in `read.socrata()`
@@ -17,6 +15,20 @@ The next planned release of RSocrata on CRAN will be version 1.6, while version 
 ### Bug fixes
 * Failure to posixify when no data ([#24](https://github.com/Chicago/RSocrata/issues/24))
 
-## Release 1.7
+# Planned Releases
+## Release 1.6.1
+### Bug fixes
+* Repair bug: ```Warning: replacing previous import by ‘curl::handle_reset’ when loading ‘RSocrata’``` ([#42](https://github.com/Chicago/RSocrata/issues42))
 
+### Documentation & Maintenance
+* Add contributor instructions ([#23](https://github.com/Chicago/RSocrata/issues/23) and [#28](https://github.com/Chicago/RSocrata/issues/28))
+* Clean-up DESCRIPTION ([#40](https://github.com/Chicago/RSocrata/issues/40))
+* Add continuous integration for Windows ([#39](https://github.com/Chicago/RSocrata/issues/39))
+
+## Release 1.7
 TBD
+
+## Release 2.0 
+This release will incorporate compatibility with recent features with Socrata's SoDA API. Tentatively, this includes:
+* Compatibility with (GeoJSON)[http://dev.socrata.com/docs/formats/geojson.html] returns and leveraging it for mapping
+* Support for [Catalog API calls](http://labs.socrata.com/docs/search.html)
