@@ -18,7 +18,7 @@ The next planned release of RSocrata on CRAN will be version 1.6.1, while versio
 # Planned Releases
 ## Version 1.6.1
 ### Bug fixes
-* Repair bug: ```Warning: replacing previous import by ‘curl::handle_reset’ when loading ‘RSocrata’``` ([#42](https://github.com/Chicago/RSocrata/issues42))
+* Repair bug: ```Warning: replacing previous import by ‘curl::handle_reset’ when loading ‘RSocrata’``` ([#42](https://github.com/Chicago/RSocrata/issues/42))
 
 ### Documentation & Maintenance
 * Add contributor instructions ([#23](https://github.com/Chicago/RSocrata/issues/23) and [#28](https://github.com/Chicago/RSocrata/issues/28))
