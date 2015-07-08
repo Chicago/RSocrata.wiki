@@ -1,6 +1,6 @@
 Below outlines upcoming features and bug fixes slated for future releases of RSocrata on the [Comprehensive R Archive Network (CRAN)](http://cran.r-project.org/). Many of these items are already available on the [issue page](https://github.com/Chicago/RSocrata/issues) and are queued in the list below.
 
-The next planned release of RSocrata on CRAN will be version 1.6.1, while version 1.7 and 2.0 are being planned. This project follows the recommendations of [Semantic Versioning 2.0.0](http://semver.org/spec/v2.0.0.html).
+The next planned release of RSocrata on CRAN will be version 1.6.1, while version 2.0 is being planned. The version numbers follow the recommendations of [Semantic Versioning 2.0.0](http://semver.org/spec/v2.0.0.html).
 
 ## Release 1.5.1
 ### Bug fixes
@@ -24,9 +24,6 @@ The next planned release of RSocrata on CRAN will be version 1.6.1, while versio
 * Add contributor instructions ([#23](https://github.com/Chicago/RSocrata/issues/23) and [#28](https://github.com/Chicago/RSocrata/issues/28))
 * Clean-up DESCRIPTION ([#40](https://github.com/Chicago/RSocrata/issues/40))
 * Add continuous integration for Windows ([#39](https://github.com/Chicago/RSocrata/issues/39))
-
-## Release 1.7
-TBD
 
 ## Release 2.0 
 This release will incorporate compatibility with recent features with Socrata's SoDA API. Tentatively, this includes:
