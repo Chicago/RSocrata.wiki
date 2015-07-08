@@ -2,11 +2,11 @@ Below outlines upcoming features and bug fixes slated for future releases of RSo
 
 The next planned release of RSocrata on CRAN will be version 1.6.1, while version 2.0 is being planned. The version numbers follow the recommendations of [Semantic Versioning 2.0.0](http://semver.org/spec/v2.0.0.html).
 
-## Release 1.5.1
+## Version 1.5.1
 ### Bug fixes
 * Deprecated `httr::guess_media()`, implement `httr::guess_type()` ([#4](https://github.com/Chicago/RSocrata/issues/4))
 
-## Release 1.6
+## Version 1.6
 ### Features
 * Show list of datasets available on any Socrata portal `ls.socrata()`
 * Allow users to pass along SODA API tokens in separate, optional argument in `read.socrata()`
@@ -16,7 +16,7 @@ The next planned release of RSocrata on CRAN will be version 1.6.1, while versio
 * Failure to posixify when no data ([#24](https://github.com/Chicago/RSocrata/issues/24))
 
 # Planned Releases
-## Release 1.6.1
+## Version 1.6.1
 ### Bug fixes
 * Repair bug: ```Warning: replacing previous import by ‘curl::handle_reset’ when loading ‘RSocrata’``` ([#42](https://github.com/Chicago/RSocrata/issues42))
 
@@ -25,7 +25,7 @@ The next planned release of RSocrata on CRAN will be version 1.6.1, while versio
 * Clean-up DESCRIPTION ([#40](https://github.com/Chicago/RSocrata/issues/40))
 * Add continuous integration for Windows ([#39](https://github.com/Chicago/RSocrata/issues/39))
 
-## Release 2.0 
+## Version 2.0 
 This release will incorporate compatibility with recent features with Socrata's SoDA API. Tentatively, this includes:
 * Compatibility with (GeoJSON)[http://dev.socrata.com/docs/formats/geojson.html] returns and leveraging it for mapping
 * Support for [Catalog API calls](http://labs.socrata.com/docs/search.html)
