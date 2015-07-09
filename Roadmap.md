@@ -25,6 +25,7 @@ The next planned release of RSocrata on CRAN will be version 1.6.1, while versio
 * Clean-up DESCRIPTION ([#40](https://github.com/Chicago/RSocrata/issues/40))
 * Add continuous integration for Windows ([#39](https://github.com/Chicago/RSocrata/issues/39))
 * Migrate Travis-CI to "proper" R YAML ([#46](https://github.com/Chicago/RSocrata/issues/39))
+* Implement code coverage monitoring ([#41](https://github.com/Chicago/RSocrata/issues/41))
 
 ## Version 2.0 
 This release will incorporate compatibility with recent features with Socrata's SoDA API. Tentatively, this includes:
