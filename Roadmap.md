@@ -29,5 +29,5 @@ The next planned release of RSocrata on CRAN will be version 1.6.1, while versio
 
 ## Version 2.0 
 This release will incorporate compatibility with recent features with Socrata's SoDA API. Tentatively, this includes:
-* Compatibility with (GeoJSON)[http://dev.socrata.com/docs/formats/geojson.html] returns and leveraging it for mapping
+* Compatibility with [GeoJSON](http://dev.socrata.com/docs/formats/geojson.html) returns and leveraging it for mapping
 * Support for [Catalog API calls](http://labs.socrata.com/docs/search.html)
