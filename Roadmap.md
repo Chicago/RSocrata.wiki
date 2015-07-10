@@ -26,6 +26,9 @@ The next planned release of RSocrata on CRAN will be version 1.6.1, while versio
 * Add continuous integration for Windows ([#39](https://github.com/Chicago/RSocrata/issues/39))
 * Migrate Travis-CI to "proper" R YAML ([#46](https://github.com/Chicago/RSocrata/issues/46))
 * Implement code coverage monitoring ([#41](https://github.com/Chicago/RSocrata/issues/41))
+* Re-including `man/` directory in repo ([#20](https://github.com/Chicago/RSocrata/issues/20))
+* Moved unit testing library to `testthat` ([#48](https://github.com/Chicago/RSocrata/issues/48))
+* Moved testing library to root so is automatically built on `Rbuild`
 
 ## Version 2.0 
 This release will incorporate compatibility with recent features with Socrata's SoDA API. Tentatively, this includes:
