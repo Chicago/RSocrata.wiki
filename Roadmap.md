@@ -4,7 +4,7 @@ The next planned release of RSocrata on CRAN will be version 1.6.1, while versio
 
 ## Version 1.5.1
 ### Bug fixes
-* Deprecated `httr::guess_media()`, implement `httr::guess_type()` ([#4](https://github.com/Chicago/RSocrata/issues/4))
+* Deprecated `httr::guess_media()`, implement `mime::guess_type()` ([#4](https://github.com/Chicago/RSocrata/issues/4))
 
 ## Version 1.6
 ### Features
