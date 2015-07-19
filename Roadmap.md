@@ -14,9 +14,9 @@ The next [planned release](https://github.com/Chicago/RSocrata/wiki/Roadmap#plan
 
 ### Bug fixes
 * Failure to posixify when no data ([#24](https://github.com/Chicago/RSocrata/issues/24))
+## Version 1.6.2
+Note: Was labelled 1.6.2--instead of 1.6.1--due to error in ticking-up version numbers.
 
-# Planned Releases
-## Version 1.6.1
 ### Bug fixes
 * Repair bug: ```Warning: replacing previous import by ‘curl::handle_reset’ when loading ‘RSocrata’``` ([#42](https://github.com/Chicago/RSocrata/issues/42))
 
@@ -29,6 +29,8 @@ The next [planned release](https://github.com/Chicago/RSocrata/wiki/Roadmap#plan
 * Re-including `man/` directory in repo ([#20](https://github.com/Chicago/RSocrata/issues/20))
 * Moved unit testing library to `testthat` ([#48](https://github.com/Chicago/RSocrata/issues/48))
 * Moved testing library to root so is automatically built on `Rbuild`
+
+# Planned Releases
 
 ## Version 2.0 
 This release will incorporate compatibility with recent features with Socrata's SoDA API. Tentatively, this includes:
