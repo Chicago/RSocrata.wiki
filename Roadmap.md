@@ -16,6 +16,7 @@ Typically, we will maintain quarterly releases on CRAN. Major releases are typic
 
 ### Bug fixes
 * Failure to posixify when no data ([#24](https://github.com/Chicago/RSocrata/issues/24))
+
 ## Version 1.6.2
 Note: Was labelled 1.6.2--instead of 1.6.1--due to error in ticking-up version numbers.
 
@@ -32,10 +33,15 @@ Note: Was labelled 1.6.2--instead of 1.6.1--due to error in ticking-up version n
 * Moved unit testing library to `testthat` ([#48](https://github.com/Chicago/RSocrata/issues/48))
 * Moved testing library to root so is automatically built on `Rbuild`
 
+## Version 1.7
+
+* Support the uploading of data sets to Socrata through `write.socrata()`
+* Download private (i.e., data sets requiring authentication) through `read.socrata()`
+
+
 # Planned Releases
 
-## Version 2.0 
-This release will incorporate compatibility with recent features with Socrata's SoDA API. Tentatively, this includes:
+Upcoming features and functionality slated for major releases.
 
 ### New features
 * Compatibility with [GeoJSON](http://dev.socrata.com/docs/formats/geojson.html) returns and leveraging it for mapping ([#43](https://github.com/Chicago/RSocrata/issues/43))
@@ -50,4 +56,4 @@ read.socrata(url, domain, fourbyfour, app_token, query)
 * Provide explicit error handling for HTTP/url issues, for instance:
     * Add specific error message for non-SoDA resource ([#16](https://github.com/Chicago/RSocrata/issues/48))
     * Replace errors similar to `2015-07-10 11:18:47.945 getResponse: Error in httr GET: 401 http://data.cityofchicago.org/resource/j8vp-2qpg.json` with a nice message/warning/stop functions
-* Separate RSocrata.R into separate files
+* Separate RSocrata.R into separate files for better code organization
