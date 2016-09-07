@@ -4,12 +4,6 @@ The next [planned release](https://github.com/Chicago/RSocrata/wiki/Roadmap#plan
 
 Typically, we will maintain quarterly releases on CRAN. Major releases are typically scheduled for January, April, July, and October.
 
-## Version 1.6
-
-* Show list of datasets available on any Socrata portal `ls.socrata()`
-* Allow users to pass along SODA API tokens in separate, optional argument in `read.socrata()`
-* Add compatibility for data.json v1.1 ([#22](https://github.com/Chicago/RSocrata/issues/22))
-
 ## Version 1.7
 
 * Support the uploading of data sets to Socrata through `write.socrata()`
