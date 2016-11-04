@@ -2,14 +2,13 @@ The Git flow process is important to establish the workflow for developers, both
 
 The proposed Git flow is heavily borrowed from [Vincent Driessen](http://nvie.com/posts/a-successful-git-branching-model/) proposal.
 
-## Main branches
-There are two main branches, `master` and `dev`, that will exist in perpetuity.
+## Protected Branch
+The `master` branch is a protected branch that does not accept direct commits. Instead, only pull requests may be requested against the `master` branch from the `dev` branch.
 
-The `master` branch should contain *stable* code that passes all unit tests and be considered the up-to-date RSocrata *beta*. The `master` branch may *differ* from CRAN if it hasn't been submitted as part of the [quarterly release cycle](https://github.com/Chicago/RSocrata/wiki/Roadmap#planned-releases).
+## Dev Branch: "Nightly" builds
+The `dev` branch contains the most recent alpha build of the code. Once the code on an issue branch (see below) appears to be completed (i.e., passed unit tests, completes the feature or fixes the bug), then it should be committed directly to the `dev` branch. This should be done as soon as the feature/issue branch is completed.
 
-The `dev` branch represents the *potentially unstable* code and be considered an *alpha*. All pull-requests should be submitted to the `dev` branch.
-
-Avoid committing directly to master or dev. Instead, do work on "issue branches" and use the `git merge` function to add them to the dev branch. Likewise, limit changes to the master branch by merging the dev branch into the master branch.
+If you do not have the ability to submit directly to the `dev` branch (e.g., outside contributors), then a pull request should be made against the `dev` branch.
 
 ## Issue Branches: for every branch, a corresponding issue
 An "issue branch" is the name for a variety of branches that correspond to parallel development of new features and bug fixes. It is called an "issue branch" because each branch *should* correspond to an issue in the GitHub Issue Tracker.
@@ -17,7 +16,7 @@ An "issue branch" is the name for a variety of branches that correspond to paral
 Each branch is a significant piece of work. Adding a new feature or fixing bug involves conversation, emails, and micro-decisions which should be documented. Since the issue tracker allows for conversation, status updates, etc., this method will allow us to tie the code with documentation.
 
 The core components of an issue branch are:
-* Each branch should be labeled with `iss` and followed by the issue number. For instance, `iss3` corresponds to Issue #3 found in the issue tracker.
+* Each branch should be labeled with `issue` and followed by the issue number. For instance, `issue105` corresponds to Issue #105 found in the issue tracker.
 * Before you create a branch, create an issue which describes the work you're going to do. Label it as an enhancement, bug fix, or whatever label best fits your work. Then, create a branch that corresponds to the issue.
 * If you're working on an enhancement or bug fix opened by another developer or community member, create the branch that corresponds to the issue.
 * As you work on the issue, comment liberally in the issue tracker. This provides a link between the code and documentation/discussion.
@@ -25,11 +24,11 @@ The core components of an issue branch are:
 For instance, suppose we want to work on a bug that was noted in issue #4. We begin with the development code base:
 ```bash
 $ git checkout dev
-$ git checkout -b iss4
-$ git push iss4
+$ git checkout -b issue4
+$ git push issue4
 ```
 
-Once you've finished your work, close the issue (through the commit message), merge it into `dev`, and push the changes to GitHub.com,:
+Once you've finished your work, note the resolution in the commit message by referencing the issue, merge it into `dev`, and push the changes to GitHub.com,:
 ```bash
 $ git checkout iss4
 $ git commit -am 'Made final changes, closes #3'
@@ -43,7 +42,7 @@ $ git push origin dev
 ## Creating Releases
 A release should be created before submitting to the CRAN repository. By definition, each merge into master should have a corresponding release. Each release should also include the build of the package source code (a `tar.gz` file).
 
-New releases should be created using the following syntax: `vX.Y.Z-buildNumber`, where `X` denotes major version, `Y` denotes minor version, and `Z` denotes patch number. The buildNumber number shows the number of builds. Please find the DESCRIPTION file and increment the build number before making a commit. There are often multiple builds for each version and this aids to ensure which version of code you're working on.
+New releases should be created using the following syntax: `vX.Y.Z`, where `X` denotes major version, `Y` denotes minor version, and `Z` denotes patch number.
 
 We will follow the [semantic versioning 2.0.0](http://semver.org/spec/v2.0.0.html) process to determine version number. In short, `X` should only increment upward when non-backward compatible changes are made, `Y` denote new features, bug fixes and `Z` denote small bug fixes.
 ```
