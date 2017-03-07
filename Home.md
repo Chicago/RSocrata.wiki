@@ -1,4 +1,4 @@
-New versions of RSocrata are typically released every quarter: January, April, July, and October. The version numbers follow the recommendations of [Semantic Versioning 2.0.0](http://semver.org/spec/v2.0.0.html). We strongly encourage all contributors to help on this project and must read the [contributor guidelines](https://github.com/Chicago/RSocrata/blob/master/CONTRIBUTING.md). The version numbers of RSocrata follow the recommendations of [Semantic Versioning 2.0.0](http://semver.org/spec/v2.0.0.html).
+New versions of RSocrata are typically released every quarter: January, April, July, and October. The version numbers follow the recommendations of [Semantic Versioning 2.0.0](http://semver.org/spec/v2.0.0.html). We welcome contributors to help on this project and must read the [contributor guidelines](https://github.com/Chicago/RSocrata/blob/master/CONTRIBUTING.md). The version numbers of RSocrata follow the recommendations of [Semantic Versioning 2.0.0](http://semver.org/spec/v2.0.0.html).
 
 ## Next release
 
