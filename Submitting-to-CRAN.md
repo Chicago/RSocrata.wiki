@@ -9,12 +9,12 @@ The canonical document on policies for submitting to CRAN is the R project's [Wr
 4. [Submit](https://cran.r-project.org/submit.html) the downloaded artifacts to CRAN.
 5. **Upon acceptance in CRAN**, make others aware of the new release through the following channels:
   * Send a note to project team on the availability of the new version
-  * Message through social media (e.g., [@ChicagoCDO](https://www.twitter.com/ChicagoCDO)
+  * Message through social media (e.g., [@ChicagoCDO](https://www.twitter.com/ChicagoCDO))
   * Post on [Digital Chicago](http://digital.cityofchicago.org) -- typically for major and minor releases
-6. Create a new [release on GitHub](https://github.com/Chicago/RSocrata/releases) with release notes.
+6. Create a new [release on GitHub](https://github.com/Chicago/RSocrata/releases) with release notes (use notes from `NEWS.md`).
 
 ## Project Manager
-1. Remove branches that have been merged and accepted in the CRAN release.
-2. _If needed_, close the applicable issues on the Issues page.
+1. _If needed_, close the applicable issues on the Issues page.
+2. Remove branches that have been merged and accepted in the CRAN release.
 3. Close the milestone
 4. Schedule a sprint review
