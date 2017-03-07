@@ -2,7 +2,7 @@ New versions of RSocrata are typically released every quarter: January, April, J
 
 ## Next release
 
-A patch release is slated for the beginning of April and will be v1.7.2. See the slated changes [here](https://github.com/Chicago/RSocrata/issues?q=is%3Aopen+is%3Aissue+milestone%3A1.7.2).
+A patch release is slated for the beginning of April and will be v1.7.2. See the slated changes [here](https://github.com/Chicago/RSocrata/issues?utf8=%E2%9C%93&q=is%3Aissue%20milestone%3A1.7.2%20).
 
 ## Roadmap
 
