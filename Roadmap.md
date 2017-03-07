@@ -1,4 +1,6 @@
-Below are new features, improvements, and better documentation that are loosely planned for the future. The list is not exhaustive. A full list of enhancements, bugs, and items being considered are listed below as well as the [issues page](../../issues). Feel free to open new issues to suggest new items or report bugs.
+Below are new features, improvements, and better documentation that are loosely planned for the future. The list is not exhaustive. A full list of enhancements, bugs, and items being considered are listed below as well as the [issues page](../../issues). 
+
+Feel free to open new issues to suggest new items or report bugs. If you do wish to contribute, please look at the [contribution guidelines](https://github.com/Chicago/RSocrata/blob/master/CONTRIBUTING.md); all new contributions must adhere to those instructions.
 
 ### New features
 * Compatibility with [GeoJSON](http://dev.socrata.com/docs/formats/geojson.html) returns and leveraging it for mapping ([#43](https://github.com/Chicago/RSocrata/issues/43))
