@@ -28,12 +28,12 @@ $ git checkout -b issue4
 $ git push issue4
 ```
 
-Once you've finished your work, note the resolution in the commit message by referencing the issue, merge it into `dev`, and push the changes to GitHub.com,:
+Once you've finished your work, note the resolution in the commit message by referencing the issue, merge it into `dev`, and push the changes to GitHub.com:
 ```bash
-$ git checkout iss4
+$ git checkout issue4
 $ git commit -am 'Made final changes, closes #3'
 $ git checkout dev
-$ git merge iss4
+$ git merge issue4
 $ git push origin dev
 ```
 
