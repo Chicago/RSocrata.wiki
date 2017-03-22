@@ -7,3 +7,15 @@ A patch release is slated for the beginning of April and will be v1.7.2. See the
 ## Roadmap
 
 Please see the [roadmap](https://github.com/Chicago/RSocrata/wiki/Roadmap) for longer-term planning.
+
+## Core Development Team
+
+The project is maintained by the [City of Chicago](www.cityofchicago.org) and led by the core development team: 
+
+  * [@tomschenkjr](www.github.com/tomschenkjr)
+  * [@geneorama](www.github.com/geneorama)
+  * [@nicklucius](www.github.com/nicklucius)
+  * [@PriyaDoIT](www.github.com/PriyaDoIT)
+
+The core development team has the responsibility to determine, with input from the open source community, the final roadmap, decide which features and bug fixes are included in the CRAN release, and the policies and guidelines for the project.
+
