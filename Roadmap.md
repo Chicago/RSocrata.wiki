@@ -4,7 +4,7 @@ Feel free to open new issues to suggest new items or report bugs. If you do wish
 
 ### New features
 * Download [GeoJSON](http://dev.socrata.com/docs/formats/geojson.html) data and leveraging it for mapping ([#43](https://github.com/Chicago/RSocrata/issues/43))
-* Support for [Catalog API calls](http://labs.socrata.com/docs/search.html) (e.g., [#114](https://github.com/Chicago/RSocrata/issues/114))
+* Support for [Catalog API calls](http://labs.socrata.com/docs/search.html) (e.g., [#114](https://github.com/Chicago/RSocrata/issues/114), [#128](https://github.com/Chicago/RSocrata/issues/114))
 * Add the additional functionality for the latest API endpoints ([version 2.1](https://dev.socrata.com/docs/endpoints.html#version-21-latest))
 * Adding fine-grain arguments to the `read.socrata` function for easier scriptability:
 ```r
