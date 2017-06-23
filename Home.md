@@ -15,7 +15,6 @@ The project is maintained by the [City of Chicago](www.cityofchicago.org) and le
   * [@tomschenkjr](www.github.com/tomschenkjr)
   * [@geneorama](www.github.com/geneorama)
   * [@nicklucius](www.github.com/nicklucius)
-  * [@PriyaDoIT](www.github.com/PriyaDoIT)
 
 The core development team has the responsibility to determine, with input from the open source community, the final roadmap, decide which features and bug fixes are included in the CRAN release, and the policies and guidelines for the project.
 
