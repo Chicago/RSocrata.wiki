@@ -13,7 +13,6 @@ Please see the [roadmap](https://github.com/Chicago/RSocrata/wiki/Roadmap) for l
 The project is maintained by the [City of Chicago](www.cityofchicago.org) and led by the core development team: 
 
   * [@tomschenkjr](www.github.com/tomschenkjr)
-  * [@geneorama](www.github.com/geneorama)
   * [@nicklucius](www.github.com/nicklucius)
 
 The core development team has the responsibility to determine, with input from the open source community, the final roadmap, decide which features and bug fixes are included in the CRAN release, and the policies and guidelines for the project.
